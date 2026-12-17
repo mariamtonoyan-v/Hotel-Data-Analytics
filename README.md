@@ -4,7 +4,7 @@
 Machine Learning final project, Faculty of Computer Science and Applied Mathematics, French University in Armenia (UFAR).
 
 **Author:** Mariam Tonoyan
-
+**Supervisors:** Varazdat Avetisyan, Varuzhan Baghdasaryan 
 ---
 
 ## Table of Contents
