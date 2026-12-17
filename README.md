@@ -12,7 +12,6 @@ Machine Learning final project, Faculty of Computer Science and Applied Mathemat
 ## Table of Contents
 - [Overview](#overview)
 - [Key Results](#key-results)
-- [Repository Structure](#repository-structure)
 - [Data Sources](#data-sources)
 - [Methodology](#methodology)
 - [How to Run](#how-to-run)
@@ -69,29 +68,10 @@ The two parts use different datasets because the Armenian data contain no cancel
 
 The **balanced Random Forest** is the best model: best F1-score and ROC-AUC, stable five-fold cross-validation (F1 = 0.707 ± 0.002) and fast training. It finds about 74% of the real cancellations. The most important features are the lead time, the total cost and price per night, the guest's country, the number of special requests and the arrival month.
 
-| Confusion matrix | Feature importance |
-|---|---|
-| ![Confusion matrix](images/confusion_matrix.png) | ![Feature importance](images/feature_importance.png) |
 
 ---
 
-## Repository Structure
 
-```
-.
-├── ML_Project_Final.ipynb      # Complete analysis (Part I and Part II)
-├── README.md
-├── requirements.txt            # Python libraries
-├── images/                     # Plots used in this README
-├── hotelam_raw.csv             # Raw scraped data, hotel.am (created by the notebook)
-├── hyurservice_raw.csv         # Raw scraped data, hyurservice.com (created by the notebook)
-├── hotels_combined_raw.csv     # Both sources stacked (created by the notebook)
-├── hotels_clean.csv            # Clean Armenian dataset, 310 hotels (created by the notebook)
-├── hotels_encoded.csv          # One-hot encoded version (created by the notebook)
-└── docs/                       # Technical report and presentation (optional)
-```
-
----
 
 ## Data Sources
 
