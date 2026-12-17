@@ -6,6 +6,7 @@ Machine Learning final project, Faculty of Computer Science and Applied Mathemat
 **Author:** Mariam Tonoyan
 
 **Supervisors:** Varazdat Avetisyan, Varuzhan Baghdasaryan 
+
 ---
 
 ## Table of Contents
